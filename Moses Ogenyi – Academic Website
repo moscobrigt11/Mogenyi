@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moses Ogenyi | Applied Research & Impact Evaluation</title>
+  <meta name="description" content="Academic and applied research website of Moses Ogenyi, focusing on impact evaluation, education, health, and public policy." />
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      color: #1f2937;
+      background: #ffffff;
+    }
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 2.5rem 1.5rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+      color: #e5e7eb;
+    }
+    nav {
+      background: #020617;
+      padding: 0.8rem 1.5rem;
+    }
+    nav a {
+      color: #e5e7eb;
+      margin-right: 1.2rem;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 2.5rem 1.5rem;
+    }
+    h2 {
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.2rem;
+      font-size: 1.5rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.6rem;
+    }
+    .cta a {
+      display: inline-block;
+      margin-right: 1rem;
+      margin-top: 1rem;
+      padding: 0.6rem 1.2rem;
+      background: #0f172a;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 0.95rem;
+    }
+    .cta a:hover {
+      background: #020617;
+    }
+    footer {
+      background: #f8fafc;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Moses Ogenyi</h1>
+  <p>Applied Research | Impact Evaluation | Education, Health & Public Policy</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#research">Research</a>
+  <a href="#projects">Projects</a>
+  <a href="#publications">Publications</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#cv">CV</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    I am an applied researcher and monitoring and evaluation professional with extensive experience in designing and implementing large-scale surveys and impact evaluations across Nigeria. My work focuses on generating rigorous evidence to inform policy decisions in education, health, social protection, and public service delivery.
+  </p>
+</section>
+
+<section id="research">
+  <h2>Research Interests</h2>
+  <ul>
+    <li>Impact Evaluation and Randomized Controlled Trials (RCTs)</li>
+    <li>Education Systems, Governance, and Accountability</li>
+    <li>Health Systems and Digital Health Innovations</li>
+    <li>Livelihoods, Social Protection, and Poverty Reduction</li>
+    <li>Data for Policy and Evidence-Based Decision Making</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Research & Projects</h2>
+  <p>
+    My research focuses on applied impact evaluation and the use of rigorous quantitative methods to inform policy and program design in low- and middle-income contexts. I have contributed to multi-year, multi-state studies in Nigeria in collaboration with academic researchers, government partners, and international funders.
+  </p>
+  <ul>
+    <li>Impact evaluation of vocational training programs for caregivers of children living with HIV (World Bank-supported)</li>
+    <li>Digital health technologies as substitutes for trained medical personnel (USAID Development Innovation Ventures)</li>
+    <li>Evaluation of digital credit products targeting low-income women in Nigeria</li>
+    <li>School-Based Management Committees and education outcomes (RISE Programme)</li>
+  </ul>
+</section>
+
+<section id="publications">
+  <h2>Publications & Working Papers</h2>
+  <p>
+    My work contributes to ongoing research projects and policy reports. A selection of publications and manuscripts in progress is listed below.
+  </p>
+  <ul>
+    <li><em>Vocational Training and Economic Outcomes among Women Caregivers</em> (Working Paper)</li>
+    <li><em>Digital Health Tools and Task-Shifting in Primary Health Care</em> (Manuscript in preparation)</li>
+    <li><em>Governance and School-Level Accountability in Nigeria</em> (Project report)</li>
+  </ul>
+</section>
+
+<section id="experience">
+  <h2>Professional Experience</h2>
+  <p><strong>Research Associate</strong><br />Innovations for Poverty Action (IPA), Nigeria</p>
+  <p>
+    I have supported the design, coordination, and implementation of multi-state field research projects, including survey programming, enumerator training, data quality monitoring, and stakeholder engagement.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills & Tools</h2>
+  <ul>
+    <li>Survey Design and Programming (SurveyCTO, ODK)</li>
+    <li>Field Operations and Research Management</li>
+    <li>Quantitative Data Analysis (Stata)</li>
+    <li>Monitoring, Evaluation, and Learning (MEL)</li>
+    <li>Research Ethics and Data Protection</li>
+  </ul>
+</section>
+
+<section id="cv">
+  <h2>Curriculum Vitae</h2>
+  <p>
+    <a href="Cv_Moses_PhD.pdf" target="_blank">Download my CV (PDF)</a>
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:moses.ogenyi@email.com">moses.ogenyi@email.com</a></p>
+</section>
+
+<footer>
+  © 2025 Moses Ogenyi. All rights reserved.
+</footer>
+
+</body>
+</html>
